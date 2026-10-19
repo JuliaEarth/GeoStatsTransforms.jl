@@ -16,7 +16,7 @@ Interpolate geotable with neighbor search on given `domain`
 * `minneighbors` - Minimum number of neighbors (default to `1`)
 * `maxneighbors` - Maximum number of neighbors (default to `10`)
 * `neighborhood` - Search neighborhood (default to `nothing`)
-* `distance`     - A distance defined in Distances.jl (default to `Euclidean()`)
+* `distance`     - A distance for neighbor search (default to `EuclideanDistance()`)
 
 Two neighbor search methods are available:
 
@@ -63,7 +63,7 @@ InterpolateNeighbors(
   minneighbors=1,
   maxneighbors=10,
   neighborhood=nothing,
-  distance=Euclidean()
+  distance=EuclideanDistance()
 ) = InterpolateNeighbors(domain, model, point, prob, minneighbors, maxneighbors, neighborhood, distance)
 
 InterpolateNeighbors(geoms::AbstractVector{<:Geometry}; kwargs...) = InterpolateNeighbors(GeometrySet(geoms); kwargs...)

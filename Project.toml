@@ -1,6 +1,6 @@
 name = "GeoStatsTransforms"
 uuid = "725d9659-360f-4996-9c94-5f19c7e4a8a6"
-version = "0.14.21"
+version = "0.14.22"
 authors = ["Júlio Hoffimann <julio.hoffimann@gmail.com> and contributors"]
 
 [deps]
@@ -39,12 +39,12 @@ Combinatorics = "1.0"
 CoordRefSystems = "0.21"
 DataScienceTraits = "1.0"
 Distances = "0.10"
-GeoStatsFunctions = "0.16"
+GeoStatsFunctions = "0.17"
 GeoStatsModels = "0.13"
 GeoTables = "1.25"
 ImageFiltering = "0.7"
 LinearAlgebra = "1.10"
-Meshes = "0.59"
+Meshes = "0.60"
 NearestNeighbors = "0.4"
 OhMyThreads = "0.5 - 0.8"
 PrecompileTools = "1.2"

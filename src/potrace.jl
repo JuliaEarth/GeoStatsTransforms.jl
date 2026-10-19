@@ -117,7 +117,7 @@ function apply(transform::Potrace, geotable::AbstractGeoTable)
     polys = map(rings) do (outer, inners)
       ochain = ring(outer)
       ichains = [ring(inner) for inner in inners]
-      PolyArea([ochain, ichains...])
+      Pgon([ochain, ichains...])
     end
     Multi(polys)
   end
